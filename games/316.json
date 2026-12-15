@@ -1,0 +1,25 @@
+{
+  "name": "Far Cry 3 Blood Dragon",
+  "help": "Find the achievement on https://steamdb.info/app/233270/stats/ and use the number at the end of its API name, e.g. FC3BD_Ach_2 -> 2.",
+  "achievements": {
+    "1": "Welcome to the party, pal: Finished Helicopter Entry",
+    "2": "One Small Step: Finished First Garrison",
+    "3": "Way to Go, Garri-Son: Finish all the Garrisons",
+    "4": "Kill Them All: Finish all the Predator's Path Quests",
+    "5": "End Game: Finished Final Showdown",
+    "6": "Nice Like Jesus: Finish all the Hostages Situations",
+    "7": "Murder Nature: Kill all the Animal Types",
+    "8": "Set Them Free: Destroy 5 Braincages",
+    "9": "Just the Tip: Kill a Dragon with the Bow",
+    "10": "Blood Dragon Down: Kill Your First Dragon",
+    "11": "Dragon Slayer: Kill 25 Dragons",
+    "12": "What are You Reading For?: Find all of Dr. Carlyle's Notes",
+    "13": "The Greatest Format of all Time: Find all VHS Tapes",
+    "14": "Hail to the King: Reach Maximum Level and Become the Ultimate Badass",
+    "15": "Running man: After saving Darling, enter Combat Mode with a Dragon and Return to Stealth",
+    "16": "Tooled Up: Own all Weapons Attachments",
+    "17": "Derp: Jump Down from 50 Meters",
+    "18": "The Drug of the Nation: Find all TV SETS to Decrypt the Hidden Message",
+    "19": "The Only True Stopper: Headshot Every Type of Enemy"
+  }
+}
