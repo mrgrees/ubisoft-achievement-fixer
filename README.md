@@ -24,8 +24,8 @@ Games with an achievement list in the [`games`](games) folder:
 
 | Game | File | Achievements |
 |---|---|---|
-| Far Cry 3 | `46.spool`, `101.spool` (two editions) | 44 |
 | Assassin's Creed Revelations | `59.spool` | 48 |
+| Far Cry 3 | `101.spool` | 44 |
 | Far Cry 3 Blood Dragon | `316.spool` | 19 |
 | Assassin's Creed IV Black Flag | `437.spool` | 60 |
 | Assassin's Creed III Remastered | `5184.spool` | 84 |
